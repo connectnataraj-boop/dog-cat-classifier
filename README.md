@@ -68,7 +68,7 @@ dog-cat-classifier/
 │   ├── Dataset.py                     # DogCatDataset class
 │   ├── transforms & data loading.py   # Transforms + dataloading
 │   ├── model.py                       # ResNet18 + custom FC head
-│   ├── train.py                       # Full training loop + Evaluation + accuracy
+│   ├── train & evaluation.py          # Full training loop + Evaluation + accuracy
 │   └── visualization.py               # Plots
 │
 ├── notebooks/
@@ -303,7 +303,7 @@ model.fc = nn.Sequential(
 )
 ```
 
-### train.py — Full Training Loop
+### train & evaluation.py — Full Training Loop
 
 ```python
 import torch
