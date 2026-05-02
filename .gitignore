@@ -1,0 +1,39 @@
+# ── Virtual environment ──────────────────────────
+venv/
+.env/
+env/
+
+# ── Dataset — ~800MB, never commit ───────────────
+data/
+*.zip
+*.tar.gz
+
+# ── Trained model weights ────────────────────────
+models/
+*.pth
+*.pt
+*.ckpt
+
+# ── Python cache ─────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Jupyter Notebook ─────────────────────────────
+.ipynb_checkpoints/
+
+# ── IDE files ────────────────────────────────────
+.vscode/
+.idea/
+
+# ── OS files ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Logs ─────────────────────────────────────────
+*.log
+*.tmp
+runs/
+
