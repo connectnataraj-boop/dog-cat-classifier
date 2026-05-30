@@ -608,12 +608,10 @@ Thumbs.db
 
 ## 👤 Author
 
-**S. Nataraj**
-Deep Learning & AI Engineer
-connectnataraj@outlook.com
+**S. Nataraj** — AI Engineer | Deep Learning & Gen AI
 Tirupur, Tamil Nadu, India
-GitHub: https://github.com/your-username
-LinkedIn: https://linkedin.com/in/your-profile
+📧 connectnataraj@outlook.com
+🔗 [GitHub](https://github.com/connectnataraj-boop) · [LinkedIn](https://www.linkedin.com/in/nataraj-sb-b5a84a3b7/)
 
 ---
 
